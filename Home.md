@@ -1,1 +1,3 @@
-Welcome to the Wiki for the University of Edinburgh Richardson Lab fMRI Analysis Pipeline!
+### ## # Welcome to the Wiki for the Richardson Lab fMRI Analysis Pipeline!
+
+
