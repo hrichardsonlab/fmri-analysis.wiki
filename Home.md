@@ -13,8 +13,13 @@ This script will create a structured project folder and copy the relevant script
 
 `./setup_project.sh PROJECT_NAME`
 
-This will create the following project structure:
-![project_structure](https://github.com/hrichardsonlab/fmri-analysis/assets/32525479/ef2272cb-7208-418e-9c6b-957cae936bce)
+The final step to setting up your project is to create symbolic links to the singularity images on the server to avoid creating copies each time someone sets up a project. To do this, run the [symlink_singularities.sh](https://github.com/hrichardsonlab/fmri-analysis/blob/master/scripts/00.setup/symlink_singularities.sh) script in your project scripts folder:
+
+`./scripts/00.setup/symlink_singulairities.sh`
+
+
+You should now have the following project structure:
+![project_structure](https://github.com/hrichardsonlab/fmri-analysis/assets/32525479/c6962304-d915-4124-b407-19ca0cb4e7f8)
 
 Subsequent analysis steps should be run from within the scripts directory in this project folder.
 
