@@ -4,4 +4,4 @@ fMRI analyses in our lab are run on the EBC server (for projects that use TEBC d
 
 Our main lab scripts (in the fmri-analysis repository) draw from the [Saxelab fMRI analysis pipeline](https://github.mit.edu/Saxelab/fmri_analysis) and were developed by Dr Melissa Thye to run on the EBC server using the TEBC-5y cohort data. 
 
-These scripts are being further adapted for running on Ebby, by Naiti Bhatt (e.g., updating the directories specified in each script).
+These scripts are being further adapted for running on Ebby, by Naiti Bhatt (e.g., updating the directories specified in each script). Differences between the pipelines are tracked [here](https://docs.google.com/document/d/1wT7iryNp9Htli7C1AvEz5JnclqSkQy3lulQLU67MuEk/edit?usp=sharing).
